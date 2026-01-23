@@ -1,9 +1,8 @@
 # 🤝 Helping Hands – NGO Awareness & Directory Website
 
-Helping Hands is a responsive and user-friendly NGO website designed to educate people about Non-Governmental Organizations (NGOs)
-and help them connect with trusted NGOs across various sectors such as Education, Health Care, Human Rights, Development, and Advocacy.
-
-This platform acts as a bridge between NGOs and individuals who want to volunteer, donate, seek help, or simply learn more about social causes.
+🤝 Helping Hands is a responsive NGO awareness and directory website that helps users explore,
+understand, and connect with NGOs across 📚 education, 🏥 healthcare, ⚖️ human rights,
+🌱 development, and 📣 advocacy using HTML, CSS, and JavaScript..
 
 ## 🌍 Features
 
