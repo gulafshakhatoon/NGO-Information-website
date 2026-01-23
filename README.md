@@ -50,10 +50,22 @@ This platform acts as a bridge between NGOs and individuals who want to voluntee
 - Search & location-based filtering
 - Contact forms and donation gateway
 
+## 📂 Files
+- [index.html](index.html)
+- [style.css](style.css)
+- [script.js](script.js)
+- [About.html](about.html)
+- [Work.html](work.html)
+- [Get-Involved.html](get-involved.html)
+
+## 🔗 Live Demo
+👉 https://your-username.github.io/your-repo-name/ 
 ## 👩‍💻 Author
 
 **Khan Tasmiya**
+
 **Gulafsha Khatoon**  
+
 **Khan Ummi Habiba**
 
 Frontend Web Development Project  
