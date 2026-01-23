@@ -58,7 +58,8 @@ understand, and connect with NGOs across 📚 education, 🏥 healthcare, ⚖️
 - [Get-Involved.html](get-involved.html)
 
 ## 🔗 Live Demo
-👉 https://your-username.github.io/your-repo-name/ 
+👉(https://gulafshakhatoon.github.io/NGO-Information-website/)
+
 ## 👩‍💻 Author
 
 **Khan Tasmiya**
